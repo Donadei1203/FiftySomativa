@@ -1,0 +1,714 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    border-radius: 0px;
+}
+
+body{
+    display: flex;
+    flex-direction: row;
+}
+
+.jaldi-regular {
+  font-family: "Jaldi", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.jaldi-bold {
+  font-family: "Jaldi", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/*  */
+.league-gothic {
+  font-family: "League Gothic", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.sansation-regular {
+    font-family: "Sansation", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+a {
+    text-decoration: none;
+}
+
+header {
+    background-color:#DF1A1A;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    height: 120px;
+    padding: 0px 0px 0px 0px ;
+}
+
+.headerup {
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    width: 100%;
+    font-size: 22px;
+    margin: 10px 0px 0px 0px;
+}
+
+.headerup a {
+    color: white;
+    background: none;
+    border: none;
+    margin: 0px 10px 0px 0px;
+    font-size: 20px;
+    cursor: pointer;
+    font-family: "Sansation", sans-serif;
+}
+
+.headerup div{
+    display: flex;
+    flex-direction: row;
+}
+
+.headerup p, button {
+    font-family: "Sansation", sans-serif;
+}
+.entrar {
+    display: flex;
+    flex-direction: row;
+}
+
+.cadastrar {
+    margin: 0px 0px 0px 990px;
+}
+
+.acessibilidade {
+    margin: 0px 300px 0px 0px;
+}
+
+/* Header Mid */
+
+.headermid{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-around;
+    width: 100%;
+    color: #ffff;
+    margin: 20px 0px 20px 0px;
+    align-items: center;
+}
+
+.headermid p {
+    margin: 0px 10px 0px 0px;
+    font-size: 20px;
+}
+
+.headermid div {
+    display: flex;
+    flex-direction: row;
+}
+
+.hamb{
+    margin: 0px 300px 0px 0px;
+    padding: 0px ;
+}
+
+.hambur {
+    padding: 0px 6px 0px 0px;
+    height: 60px;
+    width: 60px;
+}
+
+.hamb button {
+    background-color: #DF1A1A;
+    border: 0px none;
+    cursor: pointer;
+}
+
+nav{
+    height: 1000px;
+    width: 100%;
+    z-index: 1000;
+}
+
+.menu {
+    display: flex;
+    position: fixed;
+    flex-direction: column;
+    background-color: #ffff;
+    font-family: "Sansation", sans-serif;
+    padding: 20px;
+    left: -200px;
+    border-right: 1px solid black;
+    height: 100%;
+    width: 200px;
+    padding: 0px 0px 0px 0px;
+    transition-duration: 500ms;
+    justify-content: space-between;
+    font-size: 22px;
+}
+
+.menu a{
+    color: #2d2d2d;
+}
+
+.menu.open{
+    display: flex;
+    left: 0px;
+    z-index: 1000px;
+}
+
+#fundo{
+    display: none;
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+
+.menu-t{
+    display: flex;
+    font-size: 30px;
+    align-items: center;
+    width: 100%;
+    background-color: #DF1A1A;
+    color: #ffff;
+    padding: 60px 0px 0px 0px;
+}
+
+.menu-t img, button{
+    height: 60px;
+    background-color: #DF1A1A;
+    border: none;
+}
+
+.menucont {
+    display: flex;
+    flex-direction: column;
+    justify-content: baseline;
+    padding: 640px 0px 0px 0px;
+}
+
+.menucont div  {
+    margin: 0px 0px 0px 0px;
+    padding: 10px 0px 10px 20px;
+}
+
+.menudown hr{
+    margin: 0px;
+    padding: 0px;
+    width: 99%;
+}
+
+.logout {
+    display: flex;
+    flex-direction: row;
+    padding: 20px 0px 20px 20px; 
+}
+.carro {
+    margin: 0px 0px 0px 800px;
+}
+
+.busca {
+    display: flex;
+    justify-content: end;
+    width: 200px;
+    height: 33px;
+    background-color: white;
+    border-radius: 10px;
+    align-items: center;
+    margin: 8px 0px 0px 0px;
+}
+
+.busca img {
+    margin: 0px 10px 0px 0px;
+    height: 25px;
+}
+
+/* Header Down */
+.headerdown {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 705px;
+    height: 40px;
+    padding: 0px 600px 10px 600px;
+    background-color: #ffff;
+    margin: 0px 0px 0px 0px;
+    border-bottom: 1px solid black;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    position: relative;
+}
+
+.headerdown a {
+    color: black;
+    font-size: 19px;
+}
+
+.headerfiltros{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 1305px;
+    height: 40px;
+    border-bottom: 1px solid black;
+    text-align: center;
+    align-items: center;
+    margin: 10px 0px 0px 0px;
+    background-color: #ffff;
+    padding: 0px 300px 10px 300px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 400;
+    animation: start1 1000ms;
+    animation-fill-mode: forwards;
+    position: relative;
+}
+
+@keyframes start1 {
+    0%{
+        top: -40px;
+        height: 0px;
+        font-size: 0px;
+    }
+    100%{
+        top: 0px;
+        height: 40px;
+        font-size: 15px;
+    }
+}
+
+@keyframes start2 {
+    0%{
+        height: 0px;
+        width: 0px;
+    }
+    100%{
+        height: 15px;
+        width: 15px;
+    }
+}
+
+@keyframes start3 {
+    0%{ 
+        font-size: 0px;
+    }
+    100%{
+        font-size: 15px;
+    }
+}
+
+.headerfiltros div{
+    display: flex;
+}
+
+.headerfiltros div input{
+    height: 0px;
+    width: 0px;
+    animation: start2 700ms ease 500ms;
+    animation-fill-mode: forwards;
+}
+
+.headerfiltros p{
+    margin: 0px 0px 0px 5px;
+    font-size: 0px;
+    animation: start3 700ms ease 500ms;
+    animation-fill-mode: forwards;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    margin: 0px 0px 0px 0px;
+}
+
+.cont {
+    display: flex;
+    flex-direction: column;
+    margin: 100px 0px 0px 0px;
+}
+
+.ofertascont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffff;
+    border: 1px solid;
+    margin: 0px 300px 0px 300px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.ofertascont p{
+    font-size: 25px;
+    margin: 0px 1170px 20px 0px;
+    font-family: "Sansation", sans-serif;
+}
+
+.ofertas {
+    display: flex;
+    flex-direction: row;
+}
+
+.ofertas img {
+    padding: 0px 10px 0px 10px;
+    border-radius: 30px 30px 30px 30px;
+}
+
+.ofertas button {
+    border: none;
+    background-color: #ffff;
+    font-size: 30px;
+    align-items: center;
+    padding : 80px 0px 0px 0px;
+    
+}
+
+footer {
+    background-color: #2d2d2d;
+    display: flex;
+    flex-direction: column;
+    height: 400px;
+    padding: 30px 100px 150px 100px;
+    font-size: 20px;
+    margin: 200px 0px 0px 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footerup {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-around;
+    color: aliceblue;
+
+}
+
+.footerdown{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 200px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+    color: #ffff;
+}
+
+.footerdown div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 25px;
+}
+
+.footerdown .logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 25px;
+    margin: 20px 0px 0px 0px;
+    padding: 0px 100px 0px 0px;
+}
+
+
+.pagamento {
+    display: flex;
+    flex-direction: column;
+    margin: 0px 0px 0px 0px;
+}
+
+.pagamento div {
+    display: flex;
+    flex-direction: row;
+    margin: 0px 0px 0px 0px;
+}
+
+.pagamento div img {
+    background-color: #ffff;
+    border-radius: 10px;
+    border: 2px solid black;
+    padding: 5px ;
+    margin: 10px;
+}
+
+.promoc{
+    display: flex;
+    flex-direction: row;
+    margin: 20px 300px 0px 300px;
+    justify-content: space-around;
+    font-family: "Sansation", sans-serif;
+}
+
+.promoc div{
+    background-color: #fff;
+    margin: 0px 0px 0px 0px;
+    border: 1px solid #2d2d2d;
+    height: 320px;
+    width: 250px;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.promoc div img{
+    margin: 0px 10px ;
+    padding: 0px 10px;
+    border: 2px solid #2d2d2d;
+    border-radius: 20px;
+    width: 210px;
+}
+
+.promoc div p{
+    color: black;
+    margin: 5px 10px;
+    font-size: 20px;
+}
+
+.desc {
+    background-color: #FFFF40;
+    border-radius: 20px;
+    padding: 2px 0px 2px 10px;
+    width: 100px;
+}
+
+.estilosh1{
+    display: flex;
+    flex-direction: column;
+    margin: 70px auto  0px auto;
+    font-family: "Sansation", sans-serif;
+}
+
+.estilos {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 20px;
+    width: 1279px;
+    margin: 30px 0px 0px 0px;
+    padding: 20px;
+    font-size: 25px;
+}
+
+.estilos div:nth-child(1){
+    display: flex;
+    justify-content: space-between;
+}
+
+.estilos div:nth-child(1) p:nth-child(2){
+    font-size: 30px;
+    position: relative;
+    top: 160px;
+}
+
+.estilos div:nth-child(2){
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.estilos img {
+    width: 270px;
+}
+
+.indexProdutos{
+    display: flex;
+    flex-direction: row;
+    margin: 20px 300px 0px 300px;
+    justify-content: space-around;
+    font-family: "Sansation", sans-serif;
+}
+
+.indexProdutos div{
+    background-color: #fff;
+    margin: 0px 0px 0px 0px;
+    border: 1px solid #2d2d2d;
+    height: 290px;
+    width: 250px;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.indexProdutos div img{
+    margin: 0px 10px ;
+    padding: 0px 10px;
+    border: 2px solid #2d2d2d;
+    border-radius: 20px;
+    width: 210px;
+}
+
+.indexProdutos div p{
+    color: black;
+    margin: 5px 10px;
+    font-size: 20px;
+}
+
+#tituloprodutos {
+    margin: 10px 320px 0px 320px;
+    font-family: "Sansation", sans-serif;
+}
+
+#headerprodutos{
+    display: flex;
+    font-size: 30px;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 40px 300px 0px 300px;
+    font-family: "Sansation", sans-serif;
+}
+
+#headerprodutos div a{
+    align-items: center;
+    font-size: 20px;
+    color: #2d2d2d;
+    display: flex;
+    flex-direction: row;
+}
+
+.titulosecao{
+    font-family: "League Gothic", sans-serif;
+    font-size: 80px;
+}
+
+.titulosecao span{
+    color: #DF1A1A;
+}
+
+.textosecao{
+    font-family: "Jaldi", sans-serif;
+    font-weight: 700;
+    font-size: 29px;
+    text-transform: uppercase;
+}
+
+.secao1{
+    background: url(../img/banner.png);
+    color: white;
+    height: 650px;
+    padding: 20px 800px 20px 80px;
+    margin: 0px 0px 0px 0px;
+    text-align: justify;
+    text-indent: 50px;
+}
+
+.contqs{
+    display: flex;
+    flex-direction: column;
+    margin: 50px 0px 0px 0px;
+}
+
+.secao2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 100px 0px 0px 150px ;
+}
+
+.secao2 div{
+    align-items: center;
+    margin: 0px 200px 0px 300px;
+    width: 100%;
+}
+
+.secao2 div h1{
+    text-align: center;
+}
+
+.secao2 div p{
+    text-align: justify;
+    font-size: 25px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.secao2 img {
+    margin: 80px 0px 0px 0px;
+}
+
+.secao3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "League Gothic", sans-serif;
+    margin: 50px 0px 0px 0px;
+}
+
+.secao3 div{
+    display: flex;
+    flex-direction:column ;
+    background-color: #DF1A1A;
+    height: 500px;
+    width: 600px;
+    padding: 50px 80px 50px 80px;
+}
+
+.secao3 p{
+    font-size: 60px;
+}
+
+.secao3 h1{
+    font-size: 60px;
+}
+
+.mohave {
+  font-family: "Mohave", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.secao3 label{
+    font-size: 35px;
+}
+
+.secao3 p, .secao3 label{
+    font-family: "Mohave", sans-serif;
+}
+
+.secao3 input{
+    font-size: 20px;
+    padding:10px;
+}
+
+#comenta{
+    height: 150px;
+    text-align: left;
+    
+}
+
+.btn{
+    font-family: "Mohave", sans-serif;
+    background-color: #fff;
+    margin: 10px 0px 0px 0px;
+    align-self: center;
+    width: 250px;
+    font-size: 30px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.secao4{
+    display: flex;
+    flex-direction: row;
+    align-self: center;
+    margin: 20px 0px 0px 0px;
+}
+
+.secao4 a{
+    font-family: "Mohave", sans-serif;
+    display: flex;
+    flex-direction: row;
+    color: #2d2d2d;
+}

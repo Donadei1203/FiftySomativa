@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FTC</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Sansation&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Jaldi:wght@400;700&family=League+Gothic&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mohave:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="nav">
+        <div class="menu" id="navbar">
+            <div class="menu-t">
+                
+                <button onclick="hbmclbtn()">
+                    <img src="img/fechar.png">
+                </button>
+                <p>Menu</p>
+            </div>
+            <div class="menucont">
+                <img>
+                <div>
+                    <img src="img/eng.png" width="20px">
+                    <a href="">Configuração</a>
+                </div>
+                <div>
+                    <img src="img/perfil.png" width="20px">
+                    <a href="">Conta</a>
+                </div>
+            </div>
+            <div class="menudown">
+                <div>
+                    <hr>
+                </div>
+                <div class="logout">
+
+                    <img src="img/logout.png" alt=""width='30px'>
+                    <a href="">Sair</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <div id="fundo"></div>
+        <header>
+            
+            <!-- Div para parte de cima do header contendo acessibilidade, cadastrar e entrar -->
+            <div class="headerup">
+                <div class="acessibilidade">
+                    <a href="#">
+                        <img src="img/acessibilidade.png" alt="">
+                        <a href="#">Acessibilidade</a>
+                    </a>
+                </div>
+                <div class="cadastrar">
+                    <a>Cadastrar</a>
+                    <a class="entrar">
+                        <img src="img/conta.png" height="22px">
+                        <p>Entrar</p>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Div para parte do meio do header com barra de pesquisa, hamburguer, pesquisa e carrinho de compras -->
+            <div class="headermid">
+                <div class="hamb">
+                    <button onclick="hbmopbtn()">
+                        <img class="hambur" src="img/hamburguer.png" width="40px">
+                    </button>
+                    <img src="img/Design sem nome (1).png" width="200px">
+                </div> 
+                <div class="carro">
+                    <div class="busca"> <img src="img/Vector_search_icon.png" alt="" srcset=""></div>
+                    <img src="img/Carrinho.png" width="50px">
+                </div>
+            </div>
+            
+            <!-- Div para parte de baixo do header com Home, Produtos, Atendimento Virtual, Ajuda e Quem Somos -->
+            <div class="headerdown">
+                <a href="index.html"><strong>Home </strong> </a>
+                <a href="produtos.html"><strong>  Produtos </strong></a>
+                <a href=""><strong>  Atendimento Virtual</strong></a>
+                <a href=""><strong> Ajuda </strong></a>
+                <a href="qs.html"><strong>Quem Somos </strong></a>
+            </div>
+            
+        </header>
+        <div class="contqs">
+            <div class="secao1">
+                <h1 class="titulosecao">QUEM <span>SOMOS</span>?</h1>
+                <div class="textosecao">
+                    <p>Somos apaixonados por tênis — e isso vai muito além do estilo. Na Fifty this counts! acreditamos que cada par conta uma história: de movimento, atitude, conforto e identidade.</p>
+                    <p>Fundada com o propósito de unir moda, performance e acessibilidade, nossa loja nasceu para oferecer uma curadoria de modelos que vão do clássico ao lançamento mais desejado. Trabalhamos com as principais marcas do mercado e prezamos por qualidade, originalidade e um atendimento que coloca você no centro de tudo.</p>
+                    <p>Seja para o seu dia a dia, para correr atrás dos seus objetivos ou simplesmente para completar aquele look com personalidade, aqui você encontra o par ideal. Nossa missão é simples: calçar você com confiança.</p>
+                </div>
+            </div>
+
+
+            
+            <div class="secao2">
+                <img src="./img/secao2img.png" alt="">
+                <div>
+                    <h1 class="titulosecao"> <span>NOSSA</span> HISTÓRIA</h1>
+                        <p class="textosecao">Tudo começou com uma paixão: tênis. Em um pequeno quarto transformado em estoque, com poucos modelos e muita vontade de fazer diferente, nasceu a Fifty This Counts!. A ideia era simples, mas ambiciosa — oferecer tênis de qualidade, com estilo e preço justo, para quem valoriza conforto sem abrir mão da personalidade.
+                        No início, vendíamos apenas online, pelas redes sociais e aplicativos de mensagem. Com o tempo, o boca a boca fez nosso nome crescer, e nossa base de clientes também. Em menos de dois anos, abrimos nossa primeira loja física — um espaço pensado para quem curte experimentar, conversar sobre lançamentos e se sentir em casa.</p>
+                </div>
+            </div>
+            
+
+            <div class="secao3">
+                <h1 class="titulosecao"> Dúvidas?</h1>
+                <p>Entre em Contato Conosco</p>
+                <div>
+                    <label for="nome">INSIRA SEU NOME</label>
+                    <input type="text" id="nome">
+                    <label for="email">EMAIL</label>
+                    <input type="text" id="email">
+                    <label for="comenta">COMENTÁRIO</label>
+                    <input type="text" name="" id="comenta">
+                    <button class="btn">Enviar</button>
+                </div>
+            </div>
+            
+            <div class="secao4">
+                <a href="produtos.html">
+                    <h1>VEJA NOSSOS PRODUTOS</h1>
+                    <img src="img/setadir.png" width="40px" alt="">
+                </a>
+                </div>
+        </div>
+        <footer>
+            <div class="footerup">
+                <div>
+                    <p>Ajuda</p>
+                    <a>Entre em Contato Aqui</a>
+                </div>
+                
+                <div>
+                    <p>Politicas</p>
+                    <a>Confira nossos termos aqui</a>
+                </div>
+                
+                <div>
+                    <p>Redes Sociais</p>
+                    <a>Confira nossas redes sociais aqui</a>
+                </div>
+                
+                <div>
+                    <p>Lojas Físicas</p>
+                    <p>Rua das Flores, 123 - Bairro Jardim Primavera, São Paulo - SP, CEP: 01234-567</p>
+                    <p>Avenida Central, 456 - Centro, Belo Horizonte - MG, CEP: 30123-456</p>
+                    <p>Travessa dos Ipês, 789 - Bairro Vista Alegre, Curitiba - PR, CEP: 80456-789</p>
+                </div>
+            </div>
+            
+            <div class="footerdown">
+                <div class="fpag">
+                    <p>Formas de Pagamento</p>
+                    <div class="pagamento">
+                        <div>
+                            <img src="img/mastercard.png" alt="" width="100px">
+                            <img src="img/mastercard.png" alt="" width="100px">
+                            <img src="img/mastercard.png" alt="" width="100px">
+                            <img src="img/mastercard.png" alt="" width="100px">
+                        </div>
+                        <div>
+                            <img src="img/mastercard.png" alt="" width="100px">
+                            <img src="img/mastercard.png" alt="" width="100px">
+                            <img src="img/mastercard.png" alt="" width="100px">
+                            <img src="img/mastercard.png" alt="" width="100px">
+                        </div>                
+                    </div>
+                </div>
+                
+                <div class="logo">
+                    <img src="img/Design sem nome (1).png" alt="" width="200px">
+                </div>
+                
+                <div>
+                    <p>Nosso APP</p>
+                    <img src="img/googleplay.png" alt="" width="300px">
+                </div>
+            </div>
+        </footer>
+        <script src="script/script.js"></script>
+    </main>
+    </body>
+    </html>

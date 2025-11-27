@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FTC</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Sansation&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="nav">
+        <div class="menu" id="navbar">
+            <div class="menu-t">
+                
+                <button onclick="hbmclbtn()">
+                    <img src="img/fechar.png">
+                </button>
+                <p>Menu</p>
+            </div>
+            <div class="menucont">
+                <img>
+                <div>
+                    <img src="img/eng.png" width="20px">
+                    <a href="">Configuração</a>
+                </div>
+                <div>
+                    <img src="img/perfil.png" width="20px">
+                    <a href="">Conta</a>
+                </div>
+            </div>
+            <div class="menudown">
+                <div>
+                    <hr>
+                </div>
+                <div class="logout">
+
+                    <img src="img/logout.png" alt=""width='30px'>
+                    <a href="">Sair</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main>
+        <div id="fundo"></div>
+        <header>
+            
+            <!-- Div para parte de cima do header contendo acessibilidade, cadastrar e entrar -->
+            <div class="headerup">
+                <div class="acessibilidade">
+                    <a href="#">
+                        <img src="img/acessibilidade.png" alt="">
+                        <a href="#">Acessibilidade</a>
+                    </a>
+                </div>
+                <div class="cadastrar">
+                    <a>Cadastrar</a>
+                    <a class="entrar">
+                        <img src="img/conta.png" height="22px">
+                        <p>Entrar</p>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Div para parte do meio do header com barra de pesquisa, hamburguer, pesquisa e carrinho de compras -->
+            <div class="headermid">
+                <div class="hamb">
+                    <button onclick="hbmopbtn()">
+                        <img class="hambur" src="img/hamburguer.png" width="40px">
+                    </button>
+                    <img src="img/Design sem nome (1).png" width="200px">
+                </div> 
+                <div class="carro">
+                    <div class="busca"> <img src="img/Vector_search_icon.png" alt="" srcset=""></div>
+                    <img src="img/Carrinho.png" width="50px">
+                </div>
+            </div>
+            
+            <!-- Div para parte de baixo do header com Home, Produtos, Atendimento Virtual, Ajuda e Quem Somos -->
+            <div class="headerdown">
+                <a href="index.html"><strong>Home </strong> </a>
+                <a href="produtos.html"><strong>  Produtos </strong></a>
+                <a href=""><strong>  Atendimento Virtual</strong></a>
+                <a href=""><strong> Ajuda </strong></a>
+                <a href="qs.html"><strong>Quem Somos </strong></a>
+            </div>
+            
+        </header>
+        <div class="cont">
+            
+            <div class="ofertascont">
+                <P>Ofertas</P>
+                <div class="ofertas">
+                    <button><</button>
+                    <img src="img/03-desk-adicional-calcado.jpg" alt="" srcset="" width="1200px">
+                    <button>></button>
+                </div>
+            </div>
+
+            <div class="promoc">
+                
+                <div>
+                    <a href="#">
+                        <img src="img/tenis/homens-tenis-nike-dm0823-003-mc-trainer-2-preto-1691261351506.png" width="200px" alt="">
+                        <p>Nike MC Trainer 2</p>
+                        <p>R$ 299,90</p>
+                        <br>
+                        <p class="desc">Desc. 50%</p>
+                    </a>
+                </div>
+                
+                
+                <div>
+                    <a href="#">
+                        <img src="img/tenis/14_16_06_871_cw7358-601-phsrh000-2000.webp" width="200px" alt="">
+                        <p>Nike Air Zoom Pegasus 40 Fem</p>
+                        <p>R$ 399,90</p>
+                        <p class="desc">Desc. 30%</p>
+                    </a>
+                </div>
+                
+                
+                <div>
+                    <a href="#">
+                        <img src="img/tenis/homens-tenis-nike-dc3728-102-revolution-6-nn-all-white-1691258272118.png" width="200px" alt="">
+                        <p>Tênis Nike Revolution 6 Next Nature Feminino</p>
+                        <p>R$ 599,90</p>
+                        <p class="desc">Desc. 20%</p>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="estilosh1">
+                <p>Encontre seus estilos aqui</p>
+                <div class="estilos">
+                    <div>
+                        <p>Estilos</p>
+                        <p>></p>
+                    </div>
+                    <div>
+                        <img src="img/Estilos/casual.png" alt="" srcset="">
+                        <img src="img/Estilos/oldmoney.png" alt="" srcset="">
+                        <img src="img/Estilos/skate.png" alt="" srcset="">
+                        <img src="img/Estilos/streetwear.png" alt="" srcset="">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabela -->
+            <div>
+                <div id="headerprodutos">
+                    <p>Produtos</p>
+                    <div>
+                        <a href="produtos.html">
+                            <p>Ver Tudo</p>
+                            <img src="img/setadir.png" alt="" width="30px">
+                        </a>
+                    </div>
+                </div>
+                <!-- Linha -->
+                <div class="indexProdutos">
+                    <!-- Quatro Produtos -->
+                    <div>
+                        <a href="#">
+                            <img src="img/tenis/homens-tenis-nike-dm0823-003-mc-trainer-2-preto-1691261351506.png" width="200px" alt="">
+                            <p>Nike MC Trainer 2</p>
+                            <p>R$ 299,90</p>
+                            <br>
+                        </a>
+                    </div>
+
+                    <div>
+                        <a href="#">
+                            <img src="img/tenis/homens-tenis-nike-dm0823-003-mc-trainer-2-preto-1691261351506.png" width="200px" alt="">
+                            <p>Nike MC Trainer 2</p>
+                            <p>R$ 299,90</p>
+                            <br>
+                        </a>
+                    </div>
+
+                    <div>
+                        <a href="#">
+                            <img src="img/tenis/homens-tenis-nike-dm0823-003-mc-trainer-2-preto-1691261351506.png" width="200px" alt="">
+                            <p>Nike MC Trainer 2</p>
+                            <p>R$ 299,90</p>
+                            <br>
+                        </a>
+                    </div>
+
+                    <div>
+                        <a href="#">
+                            <img src="img/tenis/homens-tenis-nike-dm0823-003-mc-trainer-2-preto-1691261351506.png" width="200px" alt="">
+                            <p>Nike MC Trainer 2</p>
+                            <p>R$ 299,90</p>
+                            <br>
+                        </a>
+                    </div>
+                    <!-- Quatro Produtos -->
+                </div>
+                <!--Linha -->
+                <div class="indexProdutos">
+                    <!-- Quatro Produtos -->
+                    <div>
+                        <a href="#">
+                            <img src="img/tenis/homens-tenis-nike-dm0823-003-mc-trainer-2-preto-1691261351506.png" width="200px" alt="">
+                            <p>Nike MC Trainer 2</p>
+                            <p>R$ 299,90</p>
+                            <br>
+                        </a>
+                    </div>
+
+                    <div>
+                        <a href="#">
+                            <img src="img/tenis/homens-tenis-nike-dm0823-003-mc-trainer-2-preto-1691261351506.png" width="200px" alt="">
+                            <p>Nike MC Trainer 2</p>
+                            <p>R$ 299,90</p>
+                            <br>
+                        </a>
+                    </div>
+
+                    <div>
+                        <a href="#">
+                            <img src="img/tenis/homens-tenis-nike-dm0823-003-mc-trainer-2-preto-1691261351506.png" width="200px" alt="">
+                            <p>Nike MC Trainer 2</p>
+                            <p>R$ 299,90</p>
+                            <br>
+                        </a>
+                    </div>
+
+                    <div>
+                        <a href="#">
+                            <img src="img/tenis/homens-tenis-nike-dm0823-003-mc-trainer-2-preto-1691261351506.png" width="200px" alt="">
+                            <p>Nike MC Trainer 2</p>
+                            <p>R$ 299,90</p>
+                            <br>
+                        </a>
+                    </div>
+                    <!-- Quatro Produtos -->
+                </div>
+                <!--Linha -->
+            </div>
+            <!-- Tabela -->
+        </div>
+        <footer>
+            <div class="footerup">
+                <div>
+                    <p>Ajuda</p>
+                    <a>Entre em Contato Aqui</a>
+                </div>
+                
+                <div>
+                    <p>Politicas</p>
+                    <a>Confira nossos termos aqui</a>
+                </div>
+                
+                <div>
+                    <p>Redes Sociais</p>
+                    <a>Confira nossas redes sociais aqui</a>
+                </div>
+                
+                <div>
+                    <p>Lojas Físicas</p>
+                    <p>Rua das Flores, 123 - Bairro Jardim Primavera, São Paulo - SP, CEP: 01234-567</p>
+                    <p>Avenida Central, 456 - Centro, Belo Horizonte - MG, CEP: 30123-456</p>
+                    <p>Travessa dos Ipês, 789 - Bairro Vista Alegre, Curitiba - PR, CEP: 80456-789</p>
+                </div>
+            </div>
+            
+            <div class="footerdown">
+                <div class="fpag">
+                    <p>Formas de Pagamento</p>
+                    <div class="pagamento">
+                        <div>
+                            <img src="img/mastercard.png" alt="" width="100px">
+                            <img src="img/mastercard.png" alt="" width="100px">
+                            <img src="img/mastercard.png" alt="" width="100px">
+                            <img src="img/mastercard.png" alt="" width="100px">
+                        </div>
+                        <div>
+                            <img src="img/mastercard.png" alt="" width="100px">
+                            <img src="img/mastercard.png" alt="" width="100px">
+                            <img src="img/mastercard.png" alt="" width="100px">
+                            <img src="img/mastercard.png" alt="" width="100px">
+                        </div>                
+                    </div>
+                </div>
+                
+                <div class="logo">
+                    <img src="img/Design sem nome (1).png" alt="" width="200px">
+                </div>
+                
+                <div>
+                    <p>Nosso APP</p>
+                    <img src="img/googleplay.png" alt="" width="300px">
+                </div>
+            </div>
+        </footer>
+        <script src="script/script.js"></script>
+    </main>
+    </body>
+    </html>
